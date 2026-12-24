@@ -105,13 +105,20 @@ def download(symbols):
         return list(pool.map(fetch, symbols)), datetime.now(WIB).strftime("%d/%m/%Y %H:%M:%S")
 
 
-def striped(df):
+def striped(df, filename):
     from html import escape
     if df.empty:
         st.info("Tidak ada saham yang sesuai. Coba ubah filter sinyal atau posisi.")
         return
-    html = """<style>
-    .idxscroll{width:100%;max-height:62vh;overflow:auto;isolation:isolate;border:1px solid #bfced9;border-radius:10px}
+    html = """<!doctype html><html lang="id"><meta charset="utf-8"><style>
+    body{margin:0}
+    th button{border:0;background:none;font:600 14px system-ui;cursor:pointer;color:inherit;padding:10px 0;white-space:nowrap;width:100%;display:flex;align-items:center;justify-content:space-between;gap:6px}
+    th button b{font-size:17px;color:#bed4e3}
+    th button:hover b,th[aria-sort=ascending] b,th[aria-sort=descending] b{color:#7dffcb}
+    th:not([aria-sort=none]){background:#125950!important}
+    #csv{margin-top:10px;color:white;background:#096554;font:600 14px system-ui;cursor:pointer;border:0;border-radius:8px;padding:10px 16px}
+    
+    .idxscroll{width:100%;max-height:calc(100vh - 65px);overflow:auto;isolation:isolate;border:1px solid #bfced9;border-radius:10px}
     .idxscroll table{border-collapse:separate!important;border-spacing:0;width:max-content;min-width:100%;table-layout:fixed;font:14px system-ui;font-variant-numeric:tabular-nums;color:#163347}
     .idxscroll :is(td,th){box-sizing:border-box;height:52px;padding:0 14px!important;white-space:nowrap;text-align:right;border:0!important;border-bottom:1px solid #dce5eb!important;background:var(--stripe)}
     .idxscroll tbody tr{--stripe:#fff}
@@ -119,7 +126,7 @@ def striped(df):
     .idxscroll tbody tr:hover{--stripe:#d2f3e9}
     .idxscroll thead tr{--stripe:#15384c;color:white}
     .idxscroll th{position:sticky;top:0;z-index:3;height:46px;color:white}
-    .idxscroll{--one:78px;--two:136px}
+    .idxscroll{--one:94px;--two:148px}
     .idxscroll tr>:nth-child(-n+3){position:sticky;text-align:left;z-index:2}
     .idxscroll tr>:first-child{left:0;width:var(--one);min-width:var(--one);max-width:var(--one);font-weight:700}
     .idxscroll tr>:nth-child(2){left:var(--one);width:var(--two);min-width:var(--two);max-width:var(--two)}
@@ -127,11 +134,14 @@ def striped(df):
     .idxscroll thead tr>:nth-child(-n+3){z-index:5}
     .idxscroll a{color:#075c9a!important;text-decoration:none}
     .idxscroll a:hover{text-decoration:underline}
-    @media(max-width:650px){.idxscroll{--one:51px;--two:42px}.idxscroll table{font-size:12px}.idxscroll :is(td,th){padding:0 6px!important}.idxscroll span{display:none}}
+    @media(max-width:650px){.idxscroll{--one:68px;--two:52px}.idxscroll table,th button{font-size:12px}th button{gap:2px}.idxscroll :is(td,th){padding:0 6px!important}.idxscroll span{display:none}}
     </style><div class="idxscroll" tabindex="0"><table><thead><tr>"""
-    html += "".join("<th>"+("TV<span> • Grafik</span>" if k=="Grafik" else escape(k))+"</th>" for k in df)
+    for k in df:
+        title = "TV<span> • Grafik</span>" if k=="Grafik" else escape(k)
+        html += f'<th data-col="{escape(k)}"><button title="Urutkan {escape(k)}">{title}<b>↕</b></button></th>'
     body = []
-    for row in df.to_dict("records"):
+    csv_rows = df.to_csv(index=False,header=False,sep=";",decimal=",",float_format="%.4f").splitlines()
+    for row, csv_line in zip(df.to_dict("records"), csv_rows):
         cells = []
         for k, x in row.items():
             if pd.isna(x):
@@ -144,9 +154,55 @@ def striped(df):
                 val = f"{x:,.0f}".replace(",",".")
             else:
                 val = escape(str(x))
-            cells.append("<td>"+val+"</td>")
-        body.append("<tr>"+"".join(cells)+"</tr>")
-    st.html(html+"</tr></thead><tbody>"+"".join(body)+"</tbody></table></div>")
+            key = "" if pd.isna(x) else str(x)
+            if k=="Grafik":
+                key=row["Kode"]
+            if k=="Buy Area":
+                key=key.split("–")[0]
+            cells.append(f'<td data-key="{escape(key)}">{val}</td>')
+        body.append(f'<tr data-csv="{escape(csv_line)}">'+"".join(cells)+"</tr>")
+    html += "</tr></thead><tbody>"+"".join(body)+"</tbody></table></div>"
+    html += r"""
+    <button id="csv">Unduh CSV</button>
+    <script>
+    const table=document.querySelector("table"), body=table.tBodies[0];
+    const headers=Array.from(table.rows[0].cells);
+    const collator=new Intl.Collator("id",{numeric:true});
+    function sortTable(i,asc){
+      headers.forEach((h,j)=>{
+        h.setAttribute("aria-sort",i===j?(asc?"ascending":"descending"):"none");
+        h.querySelector("b").textContent=i===j?(asc?"↑":"↓"):"↕";
+      });
+      const rows=Array.from(body.rows);
+      rows.sort((a,b)=>{
+        const x=a.cells[i].dataset.key,y=b.cells[i].dataset.key;
+        if(!x||!y)return Number(!x)-Number(!y);
+        const cmp=Number.isFinite(+x)&&Number.isFinite(+y)?Number(x)-Number(y):collator.compare(x,y);
+        return (asc?1:-1)*cmp;
+      });
+      body.append(...rows);
+      table.parentElement.scrollTop=0;
+    }
+    headers.forEach((h,i)=>{
+      h.querySelector("button").onclick=()=>sortTable(i,h.getAttribute("aria-sort")!=="ascending");
+    });
+    sortTable(headers.findIndex(h=>h.dataset.col==="RVOL"),false);
+    document.getElementById("csv").onclick=()=>{
+      const lines=[headers.map(h=>h.dataset.col).join(";"),...Array.from(body.rows,r=>r.dataset.csv)];
+      const link=document.createElement("a");
+      link.href=URL.createObjectURL(new Blob(["\ufeff"+lines.join("\r\n")],{type:"text/csv;charset=utf-8"}));
+      link.download="__FILE__";
+      link.click();
+      setTimeout(()=>URL.revokeObjectURL(link.href),2000);
+    };
+    </script>"""
+    html=html.replace("__FILE__",filename)
+    height=min(10,len(df))*52+132
+    if hasattr(st,"iframe"):
+        st.iframe(html,height=height)
+    else:
+        import streamlit.components.v1 as components
+        components.html(html,height=height)
 
 
 def main():
@@ -226,14 +282,21 @@ def main():
         df=df[pd.to_numeric(df.RRR,errors="coerce")>=2]
     if d.checkbox("RVOL ≥ 1,5"):
         df=df[pd.to_numeric(df.RVOL,errors="coerce")>=1.5]
-    with st.expander("Urutan tabel"):
-        sort = st.selectbox("Urutkan menurut",[k for k in cols if k!="Grafik"],index=cols.index("RVOL")-1)
-        ascending = st.checkbox("Urutan naik")
-    df=df.sort_values(sort,ascending=ascending)
+    left,right,reset = st.columns([2,2,1],vertical_alignment="bottom")
+    if reset.button("Reset harga"):
+        st.session_state["lower"]=None
+        st.session_state["upper"]=None
+    lower = left.number_input("Harga minimum (Rp)",min_value=0,value=None,step=1,placeholder="Tanpa batas bawah",key="lower")
+    upper = right.number_input("Harga maksimum (Rp)",min_value=0,value=None,step=1,placeholder="Tanpa batas atas",key="upper")
+    if lower is not None and upper is not None and lower>upper:
+        st.warning("Harga minimum tidak boleh lebih besar dari harga maksimum.")
+        st.stop()
+    if lower is not None:
+        df=df[df.Harga>=lower]
+    if upper is not None:
+        df=df[df.Harga<=upper]
     st.caption(f"Tanggal terbaru {latest} · {len(df)} baris setelah filter · Data lama dan volume nol disisihkan.")
-    striped(df)
-    st.download_button("Unduh CSV",df.to_csv(index=False,sep=";",decimal=",",float_format="%.4f").encode("utf-8-sig"),
-                       ("DEMO_" if demo else "")+f"Radar_IDX_{latest}.csv","text/csv")
+    striped(df, ("DEMO_" if demo else "")+f"Radar_IDX_{latest}.csv")
     with st.expander("Cara membaca hasil"):
         st.markdown("""
 **Buy Potential** mengikuti low yang dapat bergeser. **Buy Confirmed** hanya pada bar pembalikan jika tidak ada low baru dan high mencapai low pivot + 1,5 × ATR Wilder 14. Pembalikan hari ini diberi label sementara hingga 16.30 WIB atau bila waktu harga masih sebelum 16.00. Ini perkiraan, periksa penutupan bursa.
