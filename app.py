@@ -1,5 +1,6 @@
-DEFAULT = 'AADI AALI ACES ADHI ADRO AKRA AMMN AMRT ANTM ARCI ARTO ASII AUTO BBCA BBKP BBNI BBRI BBTN BBYB BDMN BFIN BIPI BMRI BNGA BREN BRIS BRMS BRPT BSDE BTPS BUKA BULL BUMI BYAN CBDK CDIA CMRY COIN CPIN CTRA CUAN DATA DEWA DGNS DOID DSNG DSSA ELSA EMAS EMTK ENRG ERAA EXCL FILM GEMS GGRM GOTO HEAL HMSP HRTA HRUM ICBP INCO INDF INDY INKP INTP ISAT ITMG JARR JPFA JSMR KEEN KIJA KLBF LSIP MAPA MAPI MBMA MDKA MEDC MIDI MIKA MNCN MTEL MYOR NCKL NISP PANI PGAS PNBN PRDA PSAB PTBA PTPP PWON RAJA RATU SAME SCMA SIDO SILO SMGR SMRA SRAJ SSIA SSMS TAPG TBIG TINS TKIM TLKM TOWR TPIA ULTJ UNTR UNVR WIFI WIKA'
-# Radar IDX • adaptasi Confirmed + Potential dari AGAIG v3.8.1 oleh NPR
+DEFAULT = 'AADI AALI ABMM ACES ADCP ADES ADHI ADMG ADMR ADRO AEGS AGAR AGII AIMS AISA AKPI AKRA AKSI ALDO ALKA AMAN AMFG AMIN AMMN AMMS ANJT ANTM APII APLI APLN ARCI AREA ARII ARNA ARTA ARTI ASGR ASHA ASLC ASLI ASPI ASPR ASRI ASSA ATAP ATIC ATLA AUTO AVIA AWAN AXIO AYAM AYLS BABY BACH BAIK BALI BANK BAPI BATA BATR BAUT BAYU BBRM BBSS BCIP BDKR BELI BELL BESS BEST BIKE BINO BIPI BIPP BIRD BISI BKSL BLES BLOG BLTA BLTZ BLUE BMBL BMHS BMSR BMTR BOAT BOBA BOGA BOLT BOSS BRAM BRIS BRMS BRNA BRRC BSBK BSDE BSML BSSR BTPS BUAH BUDI BULL BUMI BWPT BYAN CAKK CAMP CANI CARE CASS CCSI CEKA CGAS CHEK CHEM CHIP CINT CITA CITY CLEO CLPI CMNP CMPP CMRY CNKO CNMA CPIN CPRO CRAB CRSN CSAP CSIS CSMI CSRA CTBN CTRA CYBR DADA DATA DAYA DCII DEFI DEPO DEWA DEWI DGIK DGNS DGWG DILD DIVA DKFT DKHH DMAS DMMX DMND DOOH DOSS DRMA DSFI DSNG DSSA DVLA DWGL DYAN EAST ECII EKAD ELIT ELPI ELSA ELTY EMDE ENAK ENRG ENZO EPAC EPMT ERAA ERAL ESIP ESSA ESTA EURO EXCL FAST FASW FILM FIMP FIRE FISH FLMC FMII FOOD FORE FPNI FUTR GDST GDYR GEMA GEMS GGRP GHON GIAA GJTL GLVA GMFI GMTD GOLD GOLF GOOD GPRA GPSO GRIA GRPH GRPM GTBO GULA GUNA GWSA GZCO HADE HAIS HAJJ HALO HATM HBAT HDIT HEAL HELI HERO HEXA HITS HOKI HOMI HOPE HRME HRTA HRUM HUMI HYGN IATA IBST ICBP ICON IDEA IDPR IFII IFSH IGAR IIKP IKAN IKBI IKPM IMPC INCI INCO INDF INDR INDS INDY INET INKP INPP INPS INTD INTP IOTF IPAC IPCM IPTV IRRA IRSX ISAP ISAT ISSP ITMA ITMG JARR JAST JATI JAWA JECX JELI JGLE JIHD JKON JMAS JPFA JRPT JSMR JTPE KAQI KARW KBLI KBLM KDSI KEEN KEJU KETR KIAS KICI KIJA KING KINO KIOS KJEN KKES KKGI KLAS KLBF KLIN KMDS KOBX KOCI KOIN KOKA KONI KOPI KOTA KPIG KREN KRYA KUAS LABA LABS LAJU LAND LCKM LEAD LFLO LION LIVE LMAX LMSH LOPI LPCK LPIN LPPF LRNA LSIP LTLS LUCK MAHA MAIN MANG MAPA MAPB MAPI MARK MBAP MBMA MBTO MCAS MCOL MDIA MDIY MDKA MDKI MDLA MEDS MEJA MERI MERK META MFMI MGLV MHKI MICE MIKA MINE MIRA MITI MKAP MKNT MKPI MKTR MLIA MLPL MLPT MMIX MMLP MNCN MORA MPIX MPMX MPOW MPPA MPRO MRAT MSIE MSIN MSJA MSKY MSTI MTDL MTEL MTFN MTLA MTMH MTPS MTSM MUTU MYOH MYOR NAIK NANO NASI NAYZ NCKL NELY NEST NFCX NICE NICL NIKL NPGF NRCA NSSS NTBK NZIA OASA OBAT OBMD OILS OKAS OLIV OMED PACK PAMG PANI PANR PART PBID PBSA PCAR PDES PDPP PEHA PEVE PGAS PGEO PGLI PGUN PICO PJAA PKPK PLAN PLIN PMJS PMUI PNBS PNGO POLI POLL POLU PORT POWR PPGL PPRE PPRI PPRO PRAY PRDA PRIM PSAB PSAT PSDN PSGO PSKT PSSI PTBA PTIS PTMP PTMR PTPS PTPW PTSN PTSP PURA PURI PZZA RAAM RAJA RALS RANC RBMS RCCC REAL RELF RGAS RISE RMKE RMKO ROCK RODA ROTI RSCH RSGK RUIS RUNS SAFE SAGE SAME SAMF SAPX SATU SBMA SCCO SCNP SCPI SDMU SEMA SGER SGRO SHID SICO SIDO SILO SIMP SINI SIPD SKBM SKLT SKRN SLIS SMAR SMBR SMCB SMDM SMDR SMGA SMGR SMIL SMKM SMLE SMMT SMRA SMSM SNLK SOCI SOFA SOHO SOLA SOSS SOTS SPMA SPOT SPRE SPTO SQMI SRTG SSIA SSTM STAA STTP SULI SUNI SUPR SURI SWID TALF TAMU TAPG TARA TAXI TBMS TCID TCPI TEBE TFAS TFCO TGKA TGUK TINS TIRA TIRT TKIM TLDN TLKM TMAS TMPO TNCA TOBA TOOL TOSK TOTL TOTO TPIA TPMA TRIS TRJA TRON TRST TRUK TSPC TYRE UCID UDNG UFOE ULTJ UNIC UNIQ UNTR UNVR URBN UVCR VAST VERN VICI VISI VIVA VKTR WAPO WBSA WEGE WEHA WGSH WIDI WIFI WINR WINS WIRG WOOD WOWS WTON YELO YPAS YUPI ZATA ZONE ZYRX'
+ALLOWED = frozenset(DEFAULT.split())
+# Radar IDX Syariah • adaptasi Confirmed + Potential dari AGAIG v3.8.1 oleh NPR
 import gzip
 import json
 import math
@@ -61,7 +62,7 @@ def scan(symbol, bars, stamp, provisional=False):
     res = min(peaks, default=None)
     row.update({"Buy Area": f"{lo}–{hi}", "Entry": entry, "Stop Loss": sl,
                 "Posisi": "Lewat SL" if close <= sl else "Di bawah" if close < lo else
-                          "Dalam area" if close <= hi else "Di atas",
+                          "Dalam Area" if close <= hi else "Di atas",
                 "Resistance": res, "RRR": (res-entry)/risk if res and res > entry else None})
     for n in (1, 2, 3):
         row[f"TP{n}"] = tick(entry + (n+1)*risk, True)
@@ -69,14 +70,16 @@ def scan(symbol, bars, stamp, provisional=False):
 
 
 def fetch(symbol):
+    if symbol not in ALLOWED:
+        return None, "Di luar DES"
     try:
         url = f"https://query1.finance.yahoo.com/v8/finance/chart/{symbol}.JK"
         r = requests.get(url, params={"interval":"1d", "range":"1y"},
-                         headers={"User-Agent":"Mozilla/5.0"}, timeout=(4, 10))
+                         headers={"User-Agent":"Mozilla/5.0"}, timeout=(15, 20))
         r.raise_for_status()
         x = r.json()["chart"]["result"][0]
         m = x["meta"]
-        if m["symbol"] != symbol+".JK" or m["currency"] != "IDR":
+        if symbol not in ALLOWED or m.get("exchangeName") != "JKT" or m.get("instrumentType") != "EQUITY" or m["symbol"] != symbol+".JK" or m["currency"] != "IDR":
             return None, "Simbol atau mata uang tidak sesuai"
         stamp = datetime.fromtimestamp(m["regularMarketTime"], WIB)
         q = x["indicators"]["quote"][0]
@@ -102,32 +105,92 @@ def download(symbols):
         return list(pool.map(fetch, symbols)), datetime.now(WIB).strftime("%d/%m/%Y %H:%M:%S")
 
 
+def striped(df):
+    from html import escape
+    if df.empty:
+        st.info("Tidak ada saham yang sesuai. Coba ubah filter sinyal atau posisi.")
+        return
+    html = """<style>
+    .idxscroll{width:100%;max-height:62vh;overflow:auto;isolation:isolate;border:1px solid #bfced9;border-radius:10px}
+    .idxscroll table{border-collapse:separate!important;border-spacing:0;width:max-content;min-width:100%;table-layout:fixed;font:14px system-ui;font-variant-numeric:tabular-nums;color:#163347}
+    .idxscroll :is(td,th){box-sizing:border-box;height:52px;padding:0 14px!important;white-space:nowrap;text-align:right;border:0!important;border-bottom:1px solid #dce5eb!important;background:var(--stripe)}
+    .idxscroll tbody tr{--stripe:#fff}
+    .idxscroll tbody tr:nth-child(even){--stripe:#eaf2f8}
+    .idxscroll tbody tr:hover{--stripe:#d2f3e9}
+    .idxscroll thead tr{--stripe:#15384c;color:white}
+    .idxscroll th{position:sticky;top:0;z-index:3;height:46px;color:white}
+    .idxscroll{--one:78px;--two:136px}
+    .idxscroll tr>:nth-child(-n+3){position:sticky;text-align:left;z-index:2}
+    .idxscroll tr>:first-child{left:0;width:var(--one);min-width:var(--one);max-width:var(--one);font-weight:700}
+    .idxscroll tr>:nth-child(2){left:var(--one);width:var(--two);min-width:var(--two);max-width:var(--two)}
+    .idxscroll tr>:nth-child(3){left:calc(var(--one) + var(--two));box-shadow:3px 0 4px #102e411a;font-weight:600}
+    .idxscroll thead tr>:nth-child(-n+3){z-index:5}
+    .idxscroll a{color:#075c9a!important;text-decoration:none}
+    .idxscroll a:hover{text-decoration:underline}
+    @media(max-width:650px){.idxscroll{--one:51px;--two:42px}.idxscroll table{font-size:12px}.idxscroll :is(td,th){padding:0 6px!important}.idxscroll span{display:none}}
+    </style><div class="idxscroll" tabindex="0"><table><thead><tr>"""
+    html += "".join("<th>"+("TV<span> • Grafik</span>" if k=="Grafik" else escape(k))+"</th>" for k in df)
+    body = []
+    for row in df.to_dict("records"):
+        cells = []
+        for k, x in row.items():
+            if pd.isna(x):
+                val = "—"
+            elif k == "Grafik":
+                val = f'<a aria-label="TradingView {row["Kode"]}" href="{escape(x)}" target="_blank" rel="noopener noreferrer"><span>TradingView </span>↗</a>'
+            elif k in ("RRR","RVOL","ATR 14"):
+                val = f"{x:.2f}".replace(".",",")
+            elif isinstance(x,(int,float)):
+                val = f"{x:,.0f}".replace(",",".")
+            else:
+                val = escape(str(x))
+            cells.append("<td>"+val+"</td>")
+        body.append("<tr>"+"".join(cells)+"</tr>")
+    st.html(html+"</tr></thead><tbody>"+"".join(body)+"</tbody></table></div>")
+
+
 def main():
-    st.set_page_config(page_title="Radar IDX • AGAIG", page_icon="📈", layout="wide")
+    st.set_page_config(page_title="Radar IDX Syariah • AGAIG", page_icon="📈", layout="wide")
     st.caption("BURSA EFEK INDONESIA   /   HARIAN   /   AGAIG v3.8.1")
-    st.title("Radar pembalikan harga")
+    st.title("Radar saham syariah")
     with st.sidebar:
         st.header("Pemindaian")
         demo = st.toggle("Demo • 23 Des 2026", disabled=not DEMO.exists())
+        st.markdown("[DES OJK • Periode II 2026](https://ojk.go.id/id/kanal/syariah/data-dan-statistik/daftar-efek-syariah/Pages/Daftar-Efek-Syariah-KEP31PM012026.aspx)")
+        st.caption(f"{len(ALLOWED)} kode acuan • Daftar tetap per 1 Desember 2026. Perubahan insidental perlu diperiksa.")
         with st.form("watch"):
-            text = st.text_area("Daftar saham", DEFAULT, height=230, help="Pisahkan dengan koma atau spasi.")
+            text = st.text_area("Daftar khusus (opsional)", placeholder="Contoh: LSIP NCKL MAPI", help="Kosongkan untuk semua kode syariah. Pisahkan kode dengan spasi atau koma.")
             refresh = st.form_submit_button("Pindai / perbarui", type="primary")
-        st.caption("Yahoo Finance • 1D • WIB. Permintaan saat dibuka, cache 30 detik. Harga bisa tertunda.")
-        st.caption("Jika akses dibatasi, coba daftar lebih pendek atau gunakan demo.")
-    symbols = tuple(dict.fromkeys(s.removesuffix(".JK") for s in re.split(r"[,\s]+", text.upper().strip())))
-    if len(symbols)>150 or not all(re.fullmatch("[A-Z]{4}", s) for s in symbols):
-        st.error("Masukkan 1–150 kode saham, masing-masing empat huruf.")
+        st.caption("Yahoo Finance • 1D • WIB. Cache 30 detik. Harga bisa tertunda. Jika dibatasi, coba daftar lebih pendek.")
+    requested = tuple(dict.fromkeys(x.removesuffix(".JK") for x in re.split(r"[,\s]+", text.upper().strip()) if x))
+    invalid = set(requested) - ALLOWED
+    if invalid:
+        st.warning("Dilewati karena di luar daftar syariah: " + ", ".join(sorted(invalid)))
+    symbols = tuple(x for x in requested if x in ALLOWED) if requested else tuple(DEFAULT.split())
+    if demo:
+        with gzip.open(DEMO,"rt") as f:
+            data = json.load(f)
+        symbols = tuple(x for x in symbols if x in data)
+    if not symbols:
+        st.error("Tidak ada kode yang memenuhi syarat dalam mode ini.")
         st.stop()
     key = (symbols, demo)
     if refresh or st.session_state.get("key") != key:
         if demo:
-            with gzip.open(DEMO,"rt") as f:
-                data = json.load(f)
             results = [(scan(s,data[s],"2026-12-23"),None) if s in data else (None,"Di luar demo") for s in symbols]
             when = "23 Des 2026"
         else:
             with st.spinner(f"Mengambil data {len(symbols)} saham…"):
-                results, when = download(symbols)
+                results = []
+                progress = st.progress(0)
+                for start in [0, *range(6,len(symbols),36)]:
+                    chunk, when = download(symbols[start:start+(36 if start else 6)])
+                    results.extend(chunk)
+                    if all(err in {"HTTP 429","HTTP 403","ReadTimeout","ConnectTimeout","ConnectionError","SSLError"} for _,err in chunk):
+                        results.extend([(None,"Belum dipindai akibat gangguan sumber")] * (len(symbols)-len(results)))
+                        break
+                    progress.progress(len(results)/len(symbols), text=f"{len(results)} / {len(symbols)} kode diperiksa")
+                progress.empty()
         st.session_state.update(key=key, results=results, when=when)
     if demo:
         st.warning("DEMO • Data historis tetap, 23 Desember 2026.")
@@ -143,18 +206,18 @@ def main():
         st.error("Tidak ada data. Cek koneksi atau batas akses penyedia. Mode demo tersedia jika berkas demo disertakan.")
         st.stop()
     latest = max(r["Tanggal"] for r in rows)
-    cols = "Kode|Sinyal|Harga|Buy Area|Entry|Stop Loss|TP1|TP2|TP3|RRR|RVOL|Posisi|Resistance|ATR 14|Pivot|Volume|Harga WIB|Grafik".split("|")
+    cols = "Kode|Grafik|Sinyal|Harga|Buy Area|Entry|Stop Loss|TP1|TP2|TP3|RRR|RVOL|Posisi|Resistance|ATR 14|Pivot|Volume|Harga WIB".split("|")
     df = pd.DataFrame([r for r in rows if r["Tanggal"]==latest and r["Volume"]>0]).reindex(columns=cols)
     if df.empty:
         st.warning("Tidak ada saham bervolume positif pada tanggal terbaru.")
         st.stop()
     for col, (label,value) in zip(st.columns(4), [
         ("Saham aktif",len(df)),("Buy Confirmed",sum(df.Sinyal=="Buy Confirmed")),
-        ("Buy Potential",sum(df.Sinyal=="Buy Potential")),("Dalam Buy Area",sum(df.Posisi=="Dalam area"))]):
+        ("Buy Potential",sum(df.Sinyal=="Buy Potential")),("Dalam Buy Area",sum(df.Posisi=="Dalam Area"))]):
         col.metric(label,int(value),border=True)
     a,b,c,d = st.columns([2,2,1,1])
-    signal = a.selectbox("Sinyal",["Semua","Buy Confirmed","Buy Potential","Buy sementara","Tanpa sinyal"])
-    zone = b.selectbox("Posisi",["Semua","Dalam area","Di atas","Di bawah","Lewat SL"])
+    signal = a.selectbox("Sinyal",["Semua","Buy Confirmed","Buy Potential","Buy sementara","Tanpa sinyal"], index=2)
+    zone = b.selectbox("Posisi",["Semua","Dalam Area","Di atas","Di bawah","Lewat SL"], index=1)
     if signal!="Semua":
         df=df[df.Sinyal==signal]
     if zone!="Semua":
@@ -163,12 +226,12 @@ def main():
         df=df[pd.to_numeric(df.RRR,errors="coerce")>=2]
     if d.checkbox("RVOL ≥ 1,5"):
         df=df[pd.to_numeric(df.RVOL,errors="coerce")>=1.5]
-    df=df.sort_values("RVOL",ascending=False)
-    st.caption(f"Tanggal data terbaru {latest} · {len(df)} baris setelah filter · Data lama dan volume nol disisihkan.")
-    config={"Grafik":st.column_config.LinkColumn(display_text="TradingView ↗")}
-    for k in ["RRR","RVOL","ATR 14"]:
-        config[k]=st.column_config.NumberColumn(format="%.2f")
-    st.dataframe(df,hide_index=True,column_config=config,width="stretch")
+    with st.expander("Urutan tabel"):
+        sort = st.selectbox("Urutkan menurut",[k for k in cols if k!="Grafik"],index=cols.index("RVOL")-1)
+        ascending = st.checkbox("Urutan naik")
+    df=df.sort_values(sort,ascending=ascending)
+    st.caption(f"Tanggal terbaru {latest} · {len(df)} baris setelah filter · Data lama dan volume nol disisihkan.")
+    striped(df)
     st.download_button("Unduh CSV",df.to_csv(index=False,sep=";",decimal=",",float_format="%.4f").encode("utf-8-sig"),
                        ("DEMO_" if demo else "")+f"Radar_IDX_{latest}.csv","text/csv")
     with st.expander("Cara membaca hasil"):
